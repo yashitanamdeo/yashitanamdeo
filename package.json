@@ -1,0 +1,22 @@
+{
+  "name": "github-profile-v2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "format": "prettier . --write"
+  },
+  "dependencies": {
+    "@octokit/rest": "^21.1.1",
+    "dotenv": "^16.4.7",
+    "fs-extra": "^11.3.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^24.0.0",
+    "prettier": "^3.6.2",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  }
+}
